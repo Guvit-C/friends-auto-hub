@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --color-primary-900: #000000;
+  --color-primary-800: #111827;
+  --color-primary-50: #f9fafb;
+
+  --color-accent: #059669;
+  --color-accent-hover: #047857;
+
+  --shadow-diffusion: 0 20px 40px -15px rgba(0,0,0,0.05);
+  --shadow-liquid-inset: inset 0 1px 0 rgba(255,255,255,0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-primary-50 text-slate-900 font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .liquid-glass {
+    @apply bg-white/70 backdrop-blur-md shadow-liquid-inset border border-white/20;
+  }
+  
+  .premium-shadow {
+    @apply shadow-diffusion;
+  }
+}
